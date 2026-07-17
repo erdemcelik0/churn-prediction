@@ -1,0 +1,49 @@
+=== RESULTS ===
+
+                    Model  Threshold    AUC     F1    Acc   Prec    NPV   Sens   Spec
+     Random Forest (deep)       0.50 0.8859 0.9107 0.8589 0.8721 0.7961 0.9528 0.5687
+            Random Forest       0.24 0.8767 0.9018 0.8424 0.8516 0.7901 0.9583 0.4843
+        Gradient Boosting       0.40 0.8745 0.9014 0.8405 0.8455 0.8091 0.9652 0.4552
+Logistic Regression (C=1)       0.20 0.8731 0.8994 0.8380 0.8473 0.7838 0.9583 0.4665
+      Logistic Regression       0.20 0.8730 0.8993 0.8379 0.8471 0.7836 0.9583 0.4661
+           Neural Network       0.40 0.8686 0.8993 0.8382 0.8485 0.7792 0.9566 0.4726
+                      KNN       0.48 0.8308 0.8946 0.8268 0.8281 0.8170 0.9727 0.3765
+
+
+=== CONFUSION MATRICES ===
+
+--- Logistic Regression (threshold=0.20) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1072          | FP: 1228            |
+Actual: Churn (1)    | FN: 296           | TP: 6806            |
+
+--- Logistic Regression (C=1) (threshold=0.20) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1073          | FP: 1227            |
+Actual: Churn (1)    | FN: 296           | TP: 6806            |
+
+--- Random Forest (threshold=0.24) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1114          | FP: 1186            |
+Actual: Churn (1)    | FN: 296           | TP: 6806            |
+
+--- Random Forest (deep) (threshold=0.50) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1308          | FP: 992             |
+Actual: Churn (1)    | FN: 335           | TP: 6767            |
+
+--- Gradient Boosting (threshold=0.40) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1047          | FP: 1253            |
+Actual: Churn (1)    | FN: 247           | TP: 6855            |
+
+--- Neural Network (threshold=0.40) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 1087          | FP: 1213            |
+Actual: Churn (1)    | FN: 308           | TP: 6794            |
+
+--- KNN (threshold=0.48) ---
+                     | Pred: Stay (0)   | Pred: Churn (1)     |
+Actual: Stay (0)     | TN: 866           | FP: 1434            |
+Actual: Churn (1)    | FN: 194           | TP: 6908            |
+

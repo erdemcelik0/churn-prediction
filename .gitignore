@@ -1,0 +1,10 @@
+# Competition data (proprietary, not redistributable — regenerate/download from contest source)
+*.xlsx
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+models-output/*.xlsx
